@@ -1,0 +1,24 @@
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css");
+
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Pretendard Variable", sans-serif;
+  --color-brand: #ffdf20;
+  --color-dark-bg: #111827;
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-brand text-black hover:opacity-90 transition-opacity;
+  }
+  .btn-danger {
+    @apply bg-red-600 text-white hover:bg-red-500;
+  }
+  .btn-ghost {
+    @apply text-white hover:text-brand;
+  }
+  .btn-secondary {
+    @apply bg-gray-800 text-white hover:bg-gray-700 disabled:opacity-30;
+  }
+}
